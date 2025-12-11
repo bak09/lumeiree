@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { useState, useEffect } from "react";
 import PopupVideo from "../common/popup-video";
+import ProductImage from "../common/product-image";
 
 const DetailsThumbWrapper = ({
   imageURLs,
@@ -23,7 +24,7 @@ const DetailsThumbWrapper = ({
                 className={`nav-link ${item.img === activeImg ? "active" : ""}`}
                 onClick={() => handleImageActive(item)}
               >
-                <Image
+                <ProductImage
                   src={item.img}
                   alt="image"
                   width={78}
@@ -37,7 +38,7 @@ const DetailsThumbWrapper = ({
         <div className="tab-content m-img">
           <div className="tab-pane fade show active">
             <div className="tp-product-details-nav-main-thumb p-relative">
-              <Image
+              <ProductImage
                 src={activeImg}
                 alt="product img"
                 width={imgWidth}

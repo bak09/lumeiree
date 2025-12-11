@@ -1,12 +1,10 @@
 # Shofy - Beauty & Cosmetics – Full Stack eCommerce Web Application + Admin Panel
-
-
-![Shofy Image Banner](https://i.ibb.co/yBHL1wj/beauty-cosmetics.png)
+ 
 
 Shofy Beauty & Cosmetics is a powerful and modern full stack eCommerce web application built using Next.js, Express.js, MongoDB with Mongoose, Redux Toolkit, RTK Query, Stripe payment method, Bootstrap 5, and Sass. It includes a feature-rich admin panel for easy management and control of your online store.
 
 ## Features Overview
-
+shofy-Beauty-and-Cosmetics-ecommerce-client
 - **Next.js:** Next.js is The React Framework for Production, providing a fast and scalable foundation for your eCommerce website.
 - **Express.js:** Express.js is a minimal and flexible Node.js web application framework that offers a robust set of features for web and mobile applications.
 - **MongoDB:** MongoDB is a developer-friendly data platform that provides the services and tools necessary to build distributed applications at scale.
@@ -65,79 +63,3 @@ Shofy Beauty & Cosmetics is a powerful and modern full stack eCommerce web appli
 - **User Profile and Information Update:** Allow users to update their profile information, ensuring accurate and up-to-date data for future interactions.
 - **Powerful Payment Gateway Integration using Stripe:** Securely process payments with Stripe integration, providing a smooth and reliable shopping experience for customers.
 
-## Installation and Usage
-
-To get started with Shofy, follow these steps:
-
-1. Clone the repository:
-
-   ```bash
-   https://github.com/Hamed-Hasan/shofy-Beauty-and-Cosmetics-ecommerce-client.git
-   ```
-
-2. Install dependencies:
-
-   ```bash
-   npm install
-   ```
-
-3. Configure environment variables.
-
-4. Build the project:
-
-   ```bash
-   npm run build
-   ```
-
-5. Start the server:
-
-   ```bash
-   npm run dev
-   ```
-
-6. Access the application at the specified URL.
-
-## Client Side Live Link
-
-[Shofy Client Side Live Link](https://shofy-beauty-cosmetics-ecommerce.vercel.app)
-
-## Server Side Live Link
-
-[Shofy Server Side Live Link](https://shofy-backend.vercel.app)
-
-## Client Side Repo
-
-[Shofy Client Side Repo](https://github.com/Hamed-Hasan/shofy-Beauty-and-Cosmetics-ecommerce-client.git)
-
-## Server Side Repo
-
-[Shofy Server Side Repo](https://github.com/Hamed-Hasan/shofy-Beauty-and-Cosmetics-ecommerce-backend.git)
-
-## Sources and Credits
-
-- Twitter Bootstrap
-- Swiper Slider
-- Google Fonts
-- Free Font Awesome Icons by Fontawesome
-
-## Thank You for Choosing Shofy!
-
-We hope you find Shofy to be a powerful and effective solution for your eCommerce needs. Should you encounter
-
- any issues or have any questions, please feel free to reach out to our support team at swe.hamedhasan@gmail.com. Happy selling!
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 

@@ -1,5 +1,4 @@
 import React from "react";
-import Image from "next/image";
 import { useDispatch, useSelector } from "react-redux";
 import Link from "next/link";
 // internal
@@ -7,6 +6,7 @@ import { Cart, QuickView, Wishlist } from "@/svg";
 import { handleProductModal } from "@/redux/features/productModalSlice";
 import { add_cart_product } from "@/redux/features/cartSlice";
 import { add_to_wishlist } from "@/redux/features/wishlist-slice";
+import ProductImage from "../../common/product-image";
 
 const ProductItem = ({ product, prdCenter = false,primary_style=false }) => {
   const { _id, img, title, discount, price, tags,status } = product || {};
@@ -31,7 +31,7 @@ const ProductItem = ({ product, prdCenter = false,primary_style=false }) => {
     >
       <div className="tp-product-thumb-3 mb-15 fix p-relative z-index-1">
         <Link href={`/product-details/${_id}`}>
-          <Image src={img} alt="product image" width={282} height={320} />
+          <ProductImage src={img} alt="product image" width={282} height={320} />
         </Link>
 
         <div className="tp-product-badge">

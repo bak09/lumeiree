@@ -1,5 +1,7 @@
-@import '~bootstrap/scss/bootstrap';
-@import "~slick-carousel/slick/slick.css"; 
+@import "../../node_modules/bootstrap/scss/bootstrap";
+@import "../../node_modules/slick-carousel/slick/slick.css"; 
 @import "swiper/css/bundle";
-@import 'node_modules/react-modal-video/scss/modal-video.scss';
+@import "../../node_modules/react-modal-video/scss/modal-video.scss";
 @import '../../public/assets/scss/main.scss';
+// Import local mixins (ensure Sass can resolve the relative path)
+@import "./mixins/banner";
